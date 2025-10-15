@@ -1,0 +1,92 @@
+
+* {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:"wdth" 100;
+    
+}
+
+nav.navbar {
+  z-index: 1030; /* o anche maggiore, se serve */
+}
+
+h1{
+    letter-spacing: 10px;
+    font-size: 3;
+}
+
+header{
+    background:linear-gradient(transparent, black), url(immagini/cinema_1020x680.avif);
+    background-position: center;
+    background-size: cover;
+}
+
+body{
+  background-color: black;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.faq-container {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+.accordion-button:not(.collapsed) {
+    background-color: #667eea;
+    color: white;
+}
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: #667eea;
+}
+.faq-icon {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: #667eea;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: all 0.3s;
+    z-index: 1000;
+}
+.faq-icon:hover {
+    transform: scale(1.1);
+    background: #764ba2;
+}
+.faq-icon svg {
+    width: 30px;
+    height: 30px;
+    fill: white;
+}
+.modal-content {
+    border-radius: 15px;
+}
+.modal-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 15px 15px 0 0;
+}
+.modal-body {
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+  form.p-5 {
+    padding: 2rem !important;
+  }
+}

@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog cinema</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-dark position-fixed top-0 w-100">
+      <div class="container-fluid">
+        <a class="navbar-brand text-white" href="#">Blog cinema</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active text-white" aria-current="page" href="#"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">chi siamo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">contatti</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <header class="container-fluid">
+      <div class="row vh-100 justify-content-center align-items-center">
+        <div class="col-12">
+          <h1 class="text-white text-center">Blog cinema</h1>
+        </div>
+      </div>
+    </header>
+
+    <section class="container my-5">
+      <h2 class="text-center text-white mb-4">Tutti gli articoli</h2>
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-3 mb-4">
+          <div class="card bg-dark text-white" style="width: 18rem">
+            <img
+              src="./immagini/immagine 2.jpeg"
+              class="card-img-top"
+              alt="cinema 1"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-light">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-3 mb-4">
+          <div class="card bg-dark text-white" style="width: 18rem">
+            <img
+              src="immagini/immagine 3.webp"
+              class="card-img-top"
+              alt="cinema 2"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-light">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-3 mb-4">
+          <div class="card bg-dark text-white" style="width: 18rem">
+            <img
+              src="immagini/immagine 4.webp"
+              class="card-img-top"
+              alt="cinema 3"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-light">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+            <!-- Carosello sotto le Card -->
+        <div class="row">
+            <div class="col-12">
+                <h2 class="text-center mb-4 text-light">Film in evidenza</h2>
+                <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+                    <!-- Indicatori -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+                    </div>
+                    
+                    <!-- Slide -->
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="https://www.hdwallpapers.in/download/james_cameron_4k_hd_avatar_2_the_way_of_water_banner-3840x2160.jpg" class="d-block w-100" alt="Slide 1">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Avatar 2</h5>
+                                <p>Jake Sully e Neytiri proteggono la loro famiglia dai nuovi invasori umani. Si rifugiano presso il clan marino Metkayina, scoprendo oceani alieni e creature maestose mentre combattono per la sopravvivenza di Pandora.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://wallpapers.com/images/hd/movie-poster-background-3pd6ozl8q1hk3o74.jpg" class="d-block w-100" alt="Slide 2">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>The Final Destination</h5>
+                                <p>Un gruppo di ragazzi sfugge a un disastro mortale, ma la Morte torna a reclamarli uno per uno in modi sempre più elaborati e terrificanti. Devono scoprire come spezzare la catena prima che sia troppo tardi.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://w0.peakpx.com/wallpaper/625/268/HD-wallpaper-x-men-days-of-future-past-banner-x-men-movies-banner.jpg" class="d-block w-100" alt="Slide 3">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>X-MAN</h5>
+                                <p>I mutanti, esseri umani con poteri straordinari, sono temuti dalla società. Il Professor Xavier guida gli X-Men per proteggere l'umanità, mentre Magneto crede nella supremazia mutante. Uno scontro tra due visioni opposte..</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Controlli -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Precedente</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Successivo</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Icona FAQ fissa in basso a destra -->
+    <div class="faq-icon" data-bs-toggle="modal" data-bs-target="#faqModal">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/>
+        </svg>
+    </div>
+
+    <!-- Modal Pop-up con FAQ -->
+    <div class="modal fade" id="faqModal" tabindex="-1" aria-labelledby="faqModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="faqModalLabel">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white" style="margin-right: 10px; vertical-align: middle;">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/>
+                        </svg>
+                        Domande Frequenti (FAQ)
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="accordion" id="faqModalAccordion">
+                        
+                        <!-- Domanda 1 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#modalFaq1">
+                                    Come posso acquistare i biglietti online?
+                                </button>
+                            </h2>
+                            <div id="modalFaq1" class="accordion-collapse collapse show" data-bs-parent="#faqModalAccordion">
+                                <div class="accordion-body">
+                                    Puoi acquistare i biglietti direttamente dal nostro sito web. Seleziona il film, l'orario e la sala desiderata, scegli i posti sulla mappa interattiva e procedi al pagamento. Riceverai il biglietto via email con un QR code da mostrare all'ingresso.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Domanda 2 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#modalFaq2">
+                                    Quanto tempo prima devo arrivare al cinema?
+                                </button>
+                            </h2>
+                            <div id="modalFaq2" class="accordion-collapse collapse" data-bs-parent="#faqModalAccordion">
+                                <div class="accordion-body">
+                                    Ti consigliamo di arrivare almeno 15-20 minuti prima dell'inizio dello spettacolo. Questo ti permette di ritirare i biglietti, acquistare snack e trovare il tuo posto con calma. Le proiezioni iniziano puntualmente con trailer e pubblicità.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Domanda 3 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#modalFaq3">
+                                    Posso scegliere il posto in sala?
+                                </button>
+                            </h2>
+                            <div id="modalFaq3" class="accordion-collapse collapse" data-bs-parent="#faqModalAccordion">
+                                <div class="accordion-body">
+                                    Sì! Durante l'acquisto online puoi scegliere i posti che preferisci tramite la nostra mappa interattiva della sala. I posti centrali tendono a esaurirsi velocemente, quindi ti consigliamo di prenotare in anticipo per avere la migliore selezione.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Domanda 4 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#modalFaq4">
+                                    Posso portare cibo e bevande da casa?
+                                </button>
+                            </h2>
+                            <div id="modalFaq4" class="accordion-collapse collapse" data-bs-parent="#faqModalAccordion">
+                                <div class="accordion-body">
+                                    Per motivi di sicurezza e igiene, non è consentito introdurre cibo e bevande dall'esterno. Il nostro bar offre un'ampia selezione di snack, popcorn, bibite, gelati e dolciumi a prezzi accessibili. Sono disponibili anche opzioni vegetariane e senza glutine.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Domanda 5 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#modalFaq5">
+                                    Ci sono sconti o promozioni disponibili?
+                                </button>
+                            </h2>
+                            <div id="modalFaq5" class="accordion-collapse collapse" data-bs-parent="#faqModalAccordion">
+                                <div class="accordion-body">
+                                    Offriamo diverse promozioni: biglietto ridotto per studenti, over 65 e bambini sotto i 12 anni. Ogni mercoledì "Cinema Day" con biglietti a prezzo scontato. Abbonamenti mensili e tessere fedeltà con punti accumulabili. Seguici sui social per promozioni speciali!
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Domanda 6 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#modalFaq6">
+                                    Posso cancellare o modificare la prenotazione?
+                                </button>
+                            </h2>
+                            <div id="modalFaq6" class="accordion-collapse collapse" data-bs-parent="#faqModalAccordion">
+                                <div class="accordion-body">
+                                    Puoi modificare o cancellare la tua prenotazione fino a 2 ore prima dell'inizio dello spettacolo accedendo alla sezione "Le mie prenotazioni" sul sito. Il rimborso verrà accreditato entro 3-5 giorni lavorativi. Non è possibile modificare prenotazioni effettuate meno di 2 ore prima dello spettacolo.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <p class="text-muted me-auto mb-0">Non hai trovato la risposta?</p>
+                    <button type="button" class="btn btn-primary">Contattaci</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <section class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 text-white text-center my-5">
+          <h2>Lavora con noi</h2>
+        </div>
+        <div class="col-12 col-md-4">
+          <form class="bg-secondary rounded-4 p-5">
+            <div class="mb-3 text-white">
+              <label for="exampleInputEmail1" class="form-label"
+                >Email address</label
+              >
+              <input
+                type="email"
+                class="form-control"
+                id="exampleInputEmail1"
+                aria-describedby="emailHelp"
+              />
+              <div id="emailHelp" class="form-text text-white">
+                We'll never share your email with anyone else.
+              </div>
+            </div>
+            <div class="mb-3 text-white">
+              <label for="exampleInputPassword1" class="form-label"
+                >Password</label
+              >
+              <input
+                type="password"
+                class="form-control"
+                id="exampleInputPassword1"
+              />
+            </div>
+            <div class="mb-3 form-check text-white">
+              <input
+                type="checkbox"
+                class="form-check-input"
+                id="exampleCheck1"
+              />
+              <label class="form-check-label" for="exampleCheck1"
+                >Check me out</label
+              >
+            </div>
+            <button
+              type="button"
+              class="btn btn-outline-warning"
+              data-bs-toggle="modal"
+              data-bs-target="#exampleModal"
+            >
+              Invia
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div
+      class="modal fade"
+      id="exampleModal"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">
+              Notifica di candidatura
+            </h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">Grazie per averci contattato.</div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-outline-warning"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+
+    <footer class="bg-dark text-white pt-4 pb-3 mt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 mb-4">
+            <h5 class="text-uppercase">Informazioni</h5>
+            <p><strong>Proprietario del blog:</strong> Laura Bianchi</p>
+            <p><strong>P.IVA:</strong> 09876543210</p>
+          </div>
+
+          <div class="col-md-6 mb-4 text-md-end text-center">
+            <h5 class="text-uppercase">Seguici</h5>
+            <a
+              href="https://facebook.com/cinemania"
+              target="_blank"
+              class="text-white me-3"
+            >
+              <i class="bi bi-facebook fs-4"></i>
+            </a>
+            <a
+              href="https://twitter.com/cinemania"
+              target="_blank"
+              class="text-white me-3"
+            >
+              <i class="bi bi-twitter fs-4"></i>
+            </a>
+            <a
+              href="https://instagram.com/cinemania"
+              target="_blank"
+              class="text-white me-3"
+            >
+              <i class="bi bi-instagram fs-4"></i>
+            </a>
+
+            <div class="mt-3">
+              <a href="https://www.rottentomatoes.com" target="_blank">
+                <img
+                  src="https://cinemavittoriadiamante.it/wp-content/uploads/2025/01/kk-360x618_c.png"
+                  alt="Vai su Rotten Tomatoes"
+                  class="img-fluid rounded shadow"
+                  style="max-width: 150px"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-3">
+          <small>&copy; 2025 Cinemania. Tutti i diritti riservati.</small>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
